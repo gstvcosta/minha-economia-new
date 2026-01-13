@@ -96,11 +96,10 @@
   }
 
   html {
-    width: 100%;
-    height: 100%;
     margin: 0;
     padding: 0;
-    overflow-x: hidden;
+    width: 100%;
+    /* Removido overflow-x: hidden do html para evitar conflitos */
   }
 
   body {
@@ -110,15 +109,15 @@
     width: 100%;
     margin: 0;
     padding: 0;
-    overflow-x: hidden;
+    overflow-x: hidden; /* Mantido apenas no body */
+    overflow-y: auto; /* Garante scroll nativo */
   }
 
   #root {
     width: 100%;
     min-height: 100vh;
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
   }
 
   /* Custom scrollbar styles */
