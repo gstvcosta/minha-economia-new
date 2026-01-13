@@ -53,7 +53,7 @@ const LandingPage = () => {
             transition={{ duration: 0.6, delay: 0.1 }}
             viewport={{ once: true }}
           >
-            <div className="text-center lg:text-left">
+            <div className="text-left">
               <div className="inline-flex items-center justify-center w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-lg text-white font-bold text-lg mb-6 shadow-lg" style={{boxShadow: '0 0 20px rgba(99, 102, 241, 0.4)'}}>
                 01
               </div>
@@ -64,7 +64,7 @@ const LandingPage = () => {
                 Adicione receitas e despesas direto pelo WhatsApp. Envie uma mensagem simples para o assistente virtual e ele organiza tudo automaticamente na sua conta.
               </p>
                 <div className="space-y-3 sm:space-y-4">
-                  <div className="flex items-start sm:items-center space-x-3 justify-center lg:justify-start">
+                  <div className="flex items-start sm:items-center space-x-3 justify-start">
                     <div className="h-6 w-6 rounded-full bg-secondary flex items-center justify-center flex-shrink-0">
                       <svg className="h-4 w-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -72,7 +72,7 @@ const LandingPage = () => {
                     </div>
                     <span className="text-sm sm:text-base text-muted-foreground text-left">Lançamento instantâneo via texto ou áudio</span>
                   </div>
-                  <div className="flex items-start sm:items-center space-x-3 justify-center lg:justify-start">
+                  <div className="flex items-start sm:items-center space-x-3 justify-start">
                     <div className="h-6 w-6 rounded-full bg-secondary flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                       <svg className="h-4 w-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -80,7 +80,7 @@ const LandingPage = () => {
                     </div>
                     <span className="text-sm sm:text-base text-muted-foreground text-left">Categorização automática com inteligência artificial</span>
                   </div>
-                  <div className="flex items-start sm:items-center space-x-3 justify-center lg:justify-start">
+                  <div className="flex items-start sm:items-center space-x-3 justify-start">
                     <div className="h-6 w-6 rounded-full bg-secondary flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                       <svg className="h-4 w-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -106,7 +106,7 @@ const LandingPage = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             viewport={{ once: true }}
           >
-            <div className="text-center lg:text-left order-2 lg:order-1">
+            <div className="text-left order-2 lg:order-1">
               <div className="inline-flex items-center justify-center w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-lg text-white font-bold text-lg mb-6 shadow-lg" style={{boxShadow: '0 0 20px rgba(99, 102, 241, 0.4)'}}>
                 02
               </div>
@@ -117,7 +117,7 @@ const LandingPage = () => {
               Acesse um painel completo no celular ou computador com todas as suas informações financeiras. O melhor: sem perder tempo com cadastros! O assistente organiza tudo automaticamente via WhatsApp.
               </p>
                 <div className="space-y-3 sm:space-y-4">
-                  <div className="flex items-start sm:items-center space-x-3 justify-center lg:justify-start">
+                  <div className="flex items-start sm:items-center space-x-3 justify-start">
                     <div className="h-6 w-6 rounded-full bg-secondary flex items-center justify-center flex-shrink-0">
                       <svg className="h-4 w-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -125,7 +125,7 @@ const LandingPage = () => {
                     </div>
                     <span className="text-sm sm:text-base text-muted-foreground text-left">Visualização clara do seu fluxo de caixa</span>
                   </div>
-                  <div className="flex items-start sm:items-center space-x-3 justify-center lg:justify-start">
+                  <div className="flex items-start sm:items-center space-x-3 justify-start">
                     <div className="h-6 w-6 rounded-full bg-secondary flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                       <svg className="h-4 w-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -133,7 +133,7 @@ const LandingPage = () => {
                     </div>
                     <span className="text-sm sm:text-base text-muted-foreground text-left">Tudo organizado automaticamente</span>
                   </div>
-                  <div className="flex items-start sm:items-center space-x-3 justify-center lg:justify-start">
+                  <div className="flex items-start sm:items-center space-x-3 justify-start">
                     <div className="h-6 w-6 rounded-full bg-secondary flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                       <svg className="h-4 w-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -173,7 +173,7 @@ const LandingPage = () => {
               </div>
             </div>
 
-            <div className="text-center lg:text-left order-last lg:order-last">
+            <div className="text-left order-last lg:order-last">
               <div className="inline-flex items-center justify-center w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-lg text-white font-bold text-lg mb-6 shadow-lg" style={{boxShadow: '0 0 20px rgba(255, 65, 179, 0.4)'}}>
                 03
               </div>
@@ -184,7 +184,7 @@ const LandingPage = () => {
                 O <span className="dv-brand-text">{resolvedName}</span> já vem com as principais categorias configuradas, mas você pode criar novas a qualquer momento. Perfeito para separar despesas pessoais, empresariais ou qualquer outra necessidade específica.
               </p>
                 <div className="space-y-3 sm:space-y-4">
-                  <div className="flex items-start sm:items-center space-x-3 justify-center lg:justify-start">
+                  <div className="flex items-start sm:items-center space-x-3 justify-start">
                     <div className="h-6 w-6 rounded-full bg-secondary flex items-center justify-center flex-shrink-0">
                       <svg className="h-4 w-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -192,7 +192,7 @@ const LandingPage = () => {
                     </div>
                     <span className="text-sm sm:text-base text-muted-foreground text-left">Crie quantas categorias precisar</span>
                   </div>
-                  <div className="flex items-start sm:items-center space-x-3 justify-center lg:justify-start">
+                  <div className="flex items-start sm:items-center space-x-3 justify-start">
                     <div className="h-6 w-6 rounded-full bg-secondary flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                       <svg className="h-4 w-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
@@ -200,7 +200,7 @@ const LandingPage = () => {
                     </div>
                     <span className="text-sm sm:text-base text-muted-foreground text-left">Sistema inteligente de categorização</span>
                   </div>
-                  <div className="flex items-start sm:items-center space-x-3 justify-center lg:justify-start">
+                  <div className="flex items-start sm:items-center space-x-3 justify-start">
                     <div className="h-6 w-6 rounded-full bg-secondary flex items-center justify-center flex-shrink-0 mt-0.5 sm:mt-0">
                       <svg className="h-4 w-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
